@@ -1,4 +1,5 @@
 # React + Vite
+ Local:   http://localhost:5174/
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
