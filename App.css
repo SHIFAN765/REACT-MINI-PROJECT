@@ -1,0 +1,308 @@
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+
+header {
+  text-align: center;
+  padding: 30px 0;
+  margin-bottom: 30px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+header h1 {
+  font-size: 2.5rem;
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 10px;
+}
+
+.datetime-display {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 25px;
+}
+
+
+.card {
+  background: var(--bg-card);
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border-color);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+
+.card h2 {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+  color: var(--text-primary);
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--primary);
+}
+
+
+input[type="text"],
+input[type="number"],
+input[type="date"] {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid var(--border-color);
+  border-radius: 10px;
+  background: var(--bg-dark);
+  color: var(--text-primary);
+  font-size: 1rem;
+  margin-bottom: 15px;
+  transition: border-color 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+input::placeholder {
+  color: var(--text-secondary);
+}
+
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background: var(--primary);
+  color: white;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: var(--primary-dark);
+  transform: scale(1.02);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+
+.btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.btn-group button {
+  flex: 1;
+  min-width: 80px;
+}
+
+
+.result {
+  background: var(--bg-dark);
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 15px;
+  min-height: 50px;
+  border-left: 4px solid var(--primary);
+  font-size: 1.1rem;
+}
+
+
+.task-input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.task-input-group input {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+.task-controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.task-controls button {
+  flex: 1;
+  background: var(--secondary);
+  font-size: 0.85rem;
+}
+
+.task-controls button:hover {
+  background: #0d9668;
+}
+
+.task-list {
+  list-style: none;
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+.task-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 15px;
+  background: var(--bg-dark);
+  margin-bottom: 8px;
+  border-radius: 8px;
+  border-left: 4px solid var(--warning);
+  transition: all 0.3s ease;
+}
+
+.task-list li.completed {
+  border-left-color: var(--secondary);
+  opacity: 0.7;
+}
+
+.task-list li.completed span {
+  text-decoration: line-through;
+  color: var(--text-secondary);
+}
+
+.task-list li button {
+  padding: 6px 12px;
+  font-size: 0.8rem;
+  margin-left: 8px;
+}
+
+.task-list li .complete-btn {
+  background: var(--secondary);
+}
+
+.task-list li .delete-btn {
+  background: var(--danger);
+}
+
+.task-stats {
+  margin-top: 15px;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+
+.calc-inputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.calc-inputs input {
+  margin-bottom: 10px;
+}
+
+.calc-btn {
+  font-size: 1.2rem;
+  min-width: 50px;
+}
+
+
+footer {
+  text-align: center;
+  padding: 30px;
+  margin-top: 40px;
+  color: var(--text-secondary);
+  border-top: 1px solid var(--border-color);
+}
+
+
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.8rem;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .btn-group button {
+    min-width: 60px;
+    padding: 8px 12px;
+    font-size: 0.85rem;
+  }
+}
+/* ================================
+   STRING MANIPULATOR – CUSTOM STYLE
+================================ */
+
+.string-card-custom {
+  background: linear-gradient(135deg, #0f766e, #0ea5a4);
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.15rem;
+}
+
+/* Buttons layout */
+.string-btn-group {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+/* Common button style */
+.string-btn-group button {
+  flex: 1;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Individual button colors */
+.btn-upper {
+  background: #6366f1;
+}
+
+.btn-lower {
+  background: #8b5cf6;
+}
+
+.btn-reverse {
+  background: #ec4899;
+}
+
+.btn-count {
+  background: #f59e0b;
+}
+
+/* Hover effect */
+.string-btn-group button:hover {
+  transform: translateY(-2px) scale(1.03);
+  filter: brightness(1.1);
+}
+
+/* Result box */
+.string-result-custom {
+  margin-top: 15px;
+  padding: 14px;
+  background: rgba(0, 0, 0, 0.35);
+  border-left: 4px solid #22d3ee;
+  border-radius: 8px;
+  font-size: 1.1rem;
+}
